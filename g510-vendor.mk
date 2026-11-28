@@ -647,6 +647,9 @@ PRODUCT_PACKAGES += \
     libcodec2_soft_mtk_alacdec \
     libcodec2_soft_mtk_apedec \
     libcodec2_soft_mtk_imaadpcmdec \
+    libimgsensorca \
+    libkeystore-wifi-hidl \
+    libmtkcam.eventcallback \
     libHEVCdec_sa.ca7.android \
     libMtkOmxAdpcmDec \
     libMtkOmxAlacDec \
@@ -917,6 +920,8 @@ PRODUCT_PACKAGES += \
     libcameracustom.plugin \
     libcameracustom \
     libcharon-ss \
+    libkmsetkey \
+    libmtk-ril \
     bt_drv_connac1x \
     connfem \
     fmradio_drv_mt6631 \
