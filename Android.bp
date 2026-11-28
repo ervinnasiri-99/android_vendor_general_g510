@@ -14613,6 +14613,105 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+prebuilt_lib {
+    name: "bt_drv_connac1x",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/bt_drv_connac1x.ko",
+    filename: "bt_drv_connac1x.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "connfem",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/connfem.ko",
+    filename: "connfem.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "fmradio_drv_mt6631",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/fmradio_drv_mt6631.ko",
+    filename: "fmradio_drv_mt6631.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "fpsgo",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/fpsgo.ko",
+    filename: "fpsgo.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "gps_drv",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/gps_drv.ko",
+    filename: "gps_drv.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "met",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/met.ko",
+    filename: "met.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "mt6357-accdet",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/mt6357-accdet.ko",
+    filename: "mt6357-accdet.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "trace_mmstat",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/trace_mmstat.ko",
+    filename: "trace_mmstat.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "wlan_drv_gen4m",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/wlan_drv_gen4m.ko",
+    filename: "wlan_drv_gen4m.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "wmt_chrdev_wifi",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/wmt_chrdev_wifi.ko",
+    filename: "wmt_chrdev_wifi.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
+prebuilt_lib {
+    name: "wmt_drv",
+    owner: "general",
+    src: "proprietary/vendor/lib/modules/wmt_drv.ko",
+    filename: "wmt_drv.ko",
+    sub_dir: "modules",
+    soc_specific: true,
+}
+
 android_app_import {
     name: "GoogleNetworkStackResOverlay",
     owner: "general",

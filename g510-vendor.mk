@@ -917,6 +917,17 @@ PRODUCT_PACKAGES += \
     libcameracustom.plugin \
     libcameracustom \
     libcharon-ss \
+    bt_drv_connac1x \
+    connfem \
+    fmradio_drv_mt6631 \
+    fpsgo \
+    gps_drv \
+    met \
+    mt6357-accdet \
+    trace_mmstat \
+    wlan_drv_gen4m \
+    wmt_chrdev_wifi \
+    wmt_drv \
     GoogleNetworkStackResOverlay \
     GoogleTetheringResOverlay \
     HorCali \
